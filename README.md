@@ -15,6 +15,8 @@
 
 ![进程管理主界面](docs/screenshots/procdesk-main.png)
 
+**下载**：[ProcDesk-1.2.1.apk](https://github.com/LeiGuangTianYi/ProcDesk/releases/download/v1.2.1/ProcDesk-1.2.1.apk) ｜ [源码包](https://github.com/LeiGuangTianYi/ProcDesk/releases/download/v1.2.1/ProcDesk-1.2.1-source.zip) ｜ [全部 Release](https://github.com/LeiGuangTianYi/ProcDesk/releases)
+
 ## 功能一览
 
 - **进程快照**：同一应用的多个进程归并为一行，RSS 加总，按常驻内存排序，显示占设备总内存的百分比与 RSS 大小。
