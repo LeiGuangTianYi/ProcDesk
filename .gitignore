@@ -1,0 +1,12 @@
+# 构建缓存与中间产物
+build*/
+*.idsig
+
+# 本地签名密钥（切勿提交）
+local.jks
+signing.txt
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
